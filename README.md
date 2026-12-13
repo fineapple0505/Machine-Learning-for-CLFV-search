@@ -24,6 +24,11 @@ fastbdt/           FastBDT version
 
 The environment specifications are as described below. There are 5 total steps, out of which 3 can be run to redo the hyperparameter optimisation, BDT training and plotting. The other two, signal region definition and prepration of files for BDT training cannot be done explicitly as the files required for these steps are aignificantly large. Thus, the computed signal region and BDT training files are provided; everything after this is reproducible. This can be done by running the codes separately, or by running the run_reproduce.sh script; which runs the optimisation, training and plotting.
 
+```bash
+./run_reproduce.sh <xgboost|fastbdt> <mode>
+./run_reproduce.sh xgboost eKK
+```
+
 ## A. Without basf2 (from scratch)
 
 Everything comes from conda-forge, ROOT and FastBDT included. No compiler is needed. This works on Linux and macOS and was tested end to end on Linux with ROOT 6.40, xgboost 3.4, FastBDT 6.0 and optuna 5.1.

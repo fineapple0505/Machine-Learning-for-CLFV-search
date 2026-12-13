@@ -1,0 +1,6 @@
+sample,candidates_all,events_all,expected_all,candidates_box,events_box,expected_box
+true signal,8009,8009,nan,6946,6946,nan
+fake signal,178,177,nan,85,84,nan
+signal file (true + fake),8187,8172,nan,7031,7025,nan
+crossfeed,1338,1337,nan,81,81,nan
+background,432500,431550,432650.0,8483,8469,8606.0

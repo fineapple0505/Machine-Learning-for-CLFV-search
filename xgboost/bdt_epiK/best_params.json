@@ -1,0 +1,10 @@
+{
+  "n_estimators": 300,
+  "max_depth": 3,
+  "learning_rate": 0.1,
+  "min_child_weight": 1,
+  "gamma": 0,
+  "reg_alpha": 0,
+  "reg_lambda": 1,
+  "subsample": 0.8
+}

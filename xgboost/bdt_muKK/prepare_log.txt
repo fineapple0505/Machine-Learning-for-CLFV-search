@@ -1,0 +1,41 @@
+Input: /scratch2/tau_lhh/muKK_hIDprecuts   Output: bdt_muKK
+Preselection: False   Truth matching: False
+uubar               32778 candidates   weight 1.0
+ddbar                5359 candidates   weight 1.0
+ssbar               11604 candidates   weight 1.0
+ccbar               18893 candidates   weight 1.0
+taupair             59352 candidates   weight 1.0
+mumu                    8 candidates   weight 1.0
+ee                      1 candidates   weight 10.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/muKK_hIDprecuts/gg_muKK.root
+mixed                  79 candidates   weight 1.0
+charged               227 candidates   weight 1.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/muKK_hIDprecuts/eeee_muKK.root
+eemumu                 17 candidates   weight 5.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/muKK_hIDprecuts/eepipi_muKK.root
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/muKK_hIDprecuts/eeKK_muKK.root
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/muKK_hIDprecuts/eepp_muKK.root
+eetautau              337 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/muKK_hIDprecuts/K0K0barISR_muKK.root
+KKISR                   2 candidates   weight 0.5
+pipiISR                 6 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/muKK_hIDprecuts/pipipi0ISR_muKK.root
+mumumumu                6 candidates   weight 0.5
+mumutautau             12 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/muKK_hIDprecuts/tautautautau_muKK.root
+signal               6812 candidates   weight 18.88
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/muKK_hIDprecuts/gen_epipi_muKK.root
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/muKK_hIDprecuts/gen_eKpi_muKK.root
+crossfeed epiK         17 candidates   weight 18.88
+crossfeed eKK          35 candidates   weight 18.88
+crossfeed mupipi         1 candidates   weight 18.88
+crossfeed muKpi       275 candidates   weight 18.88
+crossfeed mupiK       319 candidates   weight 18.88
+====================================
+Preparation finished.
+Fold file: bdt_muKK/bdt_fold0.root
+Fold file: bdt_muKK/bdt_fold1.root
+Fold file: bdt_muKK/bdt_fold2.root
+Fold file: bdt_muKK/bdt_fold3.root
+Fold file: bdt_muKK/bdt_fold4.root
+====================================

@@ -1,0 +1,16 @@
+sample,n_mc,expected_total,bdt_eff,expected_box_after_cut,n_mc_box_after_cut
+uubar,552,552.0,0.0,0.0,0
+taupair,240,240.0,0.029166666666666667,3.0,3
+ssbar,219,219.0,0.0045662100456621,0.0,0
+ddbar,70,70.0,0.0,0.0,0
+ccbar,34,34.0,0.11764705882352941,0.0,0
+ee,2,20.0,0.0,0.0,0
+eeee,3,15.0,0.0,0.0,0
+eetautau,1,0.5,0.0,0.0,0
+signal; true,5990,nan,0.46060100166944906,nan,2627
+signal; fake,41,nan,0.3902439024390244,nan,10
+crossfeed eKpi,4,nan,0.0,nan,0
+crossfeed epiK,6,nan,0.16666666666666666,nan,0
+crossfeed muKpi,1,nan,0.0,nan,0
+crossfeed mupiK,3,nan,0.0,nan,0
+crossfeed muKK,24,nan,0.041666666666666664,nan,0

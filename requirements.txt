@@ -1,0 +1,14 @@
+# Python packages for the tau -> l h h BDT scripts (pip names). Install with
+#   python3 -m pip install -r requirements.txt
+#
+# Not installable with pip, needed as well:
+#   ROOT >= 6.24 with PyROOT and RooFit (and hadd on PATH)   -> conda-forge "root", or root.cern/install
+#   FastBDT with its Python interface PyFastBDT (FastBDT version only) -> conda-forge "fastbdt", or build from source
+# environment.yml installs all of it, ROOT and FastBDT included, in one step.
+numpy>=1.21
+scipy>=1.7
+scikit-learn>=1.0
+matplotlib>=3.4
+xgboost>=1.6        # XGBoost version
+optuna>=3.0         # optimise_bdt.py
+plothist            # optional: plot style of plot_bdt.py

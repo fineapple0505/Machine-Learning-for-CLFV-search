@@ -1,0 +1,10 @@
+fitted: /scratch2/tau_lhh/mupipi_skim/tau_mupipi_skimntuple.root
+plotted: /scratch2/tau_lhh/mupipi_skim/tau_mupipi_skimntuple.root
+cut: tau_sig_isSignal == 1 || tau_sig_mcErrors == 2048
+mu_M  = 1.77746   sigma_M^L  = 0.00507   sigma_M^R  = 0.00440
+mu_dE = -0.00050   sigma_dE^L = 0.01440   sigma_dE^R = 0.01250
+rho = -13.215 deg
+box:  1.67613 < M < 1.86554,   -0.28842 < deltaE < 0.24953
+n = 9.9773  (90% of the signal events in the box of the fitted file)
+fitted      12305 signal events:  85.84% in box,  77.25% in ellipse (= 89.99% of the box events) |    12305 candidates:  85.84% in box
+         signal candidates outside the box: 1.50% M < lo, 0.20% M > hi, 13.44% dE < lo, 0.13% dE > hi (of all signal candidates)

@@ -1,0 +1,43 @@
+/scratch2/tau_lhh/tau_lhh_bdt/fastbdt/bdt_config.py:236: FutureWarning: In the future `np.bool` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, "bool"):          # older PyFastBDT uses np.bool, which numpy 1.24-1.26 removed
+Input: /scratch2/tau_lhh/epipi_hIDprecuts   Output: bdt_epipi
+Preselection: False   Truth matching: False
+uubar               82894 candidates   weight 1.0
+ddbar               18393 candidates   weight 1.0
+ssbar                9541 candidates   weight 1.0
+ccbar               23345 candidates   weight 1.0
+taupair            388126 candidates   weight 1.0
+mumu                   92 candidates   weight 1.0
+ee                    711 candidates   weight 10.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epipi_hIDprecuts/gg_epipi.root
+mixed                2945 candidates   weight 1.0
+charged              2328 candidates   weight 1.0
+eeee                 5518 candidates   weight 5.0
+eemumu               1790 candidates   weight 5.0
+eepipi                 12 candidates   weight 1.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epipi_hIDprecuts/eeKK_epipi.root
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epipi_hIDprecuts/eepp_epipi.root
+eetautau             7717 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epipi_hIDprecuts/K0K0barISR_epipi.root
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epipi_hIDprecuts/KKISR_epipi.root
+pipiISR                29 candidates   weight 0.5
+pipipi0ISR             15 candidates   weight 0.5
+mumumumu               32 candidates   weight 0.5
+mumutautau            562 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epipi_hIDprecuts/tautautautau_epipi.root
+signal               9036 candidates   weight 63.69
+crossfeed eKpi        967 candidates   weight 63.69
+crossfeed epiK       1081 candidates   weight 63.69
+crossfeed eKK          89 candidates   weight 63.69
+crossfeed mupipi        87 candidates   weight 63.69
+crossfeed muKpi        32 candidates   weight 63.69
+crossfeed mupiK        14 candidates   weight 63.69
+crossfeed muKK          5 candidates   weight 63.69
+====================================
+Preparation finished.
+Fold file: bdt_epipi/bdt_fold0.root
+Fold file: bdt_epipi/bdt_fold1.root
+Fold file: bdt_epipi/bdt_fold2.root
+Fold file: bdt_epipi/bdt_fold3.root
+Fold file: bdt_epipi/bdt_fold4.root
+====================================

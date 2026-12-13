@@ -1,0 +1,6 @@
+{
+  "mode": "mupiK", "fitted": "/scratch2/tau_lhh/mupiK_skim/tau_mupiK_skimntuple.root", "cut": "tau_sig_isSignal == 1 || tau_sig_mcErrors == 2048", "mass": "tau_sig_InvM", "sigma_e": "tau_sig_deltaE",
+  "muM": 1.777042, "dML": 0.004041114, "dMR": 0.004015016,
+  "muE": -0.0009823307, "dEL": 0.01416927, "dER": 0.01218168,
+  "rho": -0.1668438, "nbox": 20, "n": 10.2187, "frac": 0.9, "n_in_box": true, "n_from": "fitted"
+}

@@ -1,0 +1,6 @@
+{
+  "mode": "eKK", "fitted": "/scratch2/tau_lhh/eKK_skim/tau_eKK_skimntuple.root", "cut": "tau_sig_isSignal == 1 || tau_sig_mcErrors == 2048", "mass": "tau_sig_InvM", "sigma_e": "tau_sig_deltaE",
+  "muM": 1.776937, "dML": 0.003723925, "dMR": 0.00318776,
+  "muE": -0.002254959, "dEL": 0.01515521, "dER": 0.01257933,
+  "rho": -0.1759759, "nbox": 20, "n": 11.1936, "frac": 0.9, "n_in_box": true, "n_from": "fitted"
+}

@@ -1,0 +1,57 @@
+/scratch2/tau_lhh/tau_lhh_bdt/fastbdt/bdt_config.py:236: FutureWarning: In the future `np.bool` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, "bool"):          # older PyFastBDT uses np.bool, which numpy 1.24-1.26 removed
+fold 1: 1196 signal, 213 background candidates in the training region
+fold 2: 1180 signal, 227 background candidates in the training region
+fold 3: 1257 signal, 234 background candidates in the training region
+fold 4: 1175 signal, 203 background candidates in the training region
+trial   0 COMPLETE loss 0.32055   best so far: trial 0
+trial   1 COMPLETE loss 0.38091   best so far: trial 0
+trial   2 COMPLETE loss 0.39067   best so far: trial 0
+trial   3 COMPLETE loss 0.69492   best so far: trial 0
+trial   4 COMPLETE loss 0.40687   best so far: trial 0
+trial   5 PRUNED   loss 0.55305   best so far: trial 0
+trial   6 PRUNED   loss 2.57869   best so far: trial 0
+trial   7 PRUNED   loss 1.20024   best so far: trial 0
+trial   8 PRUNED   loss 0.46758   best so far: trial 0
+trial   9 PRUNED   loss 1.77759   best so far: trial 0
+trial  10 COMPLETE loss 0.32602   best so far: trial 0
+trial  11 COMPLETE loss 0.32704   best so far: trial 0
+trial  12 COMPLETE loss 0.30906   best so far: trial 12
+trial  13 COMPLETE loss 0.34207   best so far: trial 12
+trial  14 PRUNED   loss 0.41690   best so far: trial 12
+trial  15 COMPLETE loss 0.33273   best so far: trial 12
+trial  16 PRUNED   loss 0.42375   best so far: trial 12
+trial  17 COMPLETE loss 0.31938   best so far: trial 12
+trial  18 PRUNED   loss 0.46881   best so far: trial 12
+trial  19 COMPLETE loss 0.31945   best so far: trial 12
+trial  20 PRUNED   loss 0.51133   best so far: trial 12
+trial  21 COMPLETE loss 0.32103   best so far: trial 12
+trial  22 PRUNED   loss 0.42403   best so far: trial 12
+trial  23 COMPLETE loss 0.31267   best so far: trial 12
+trial  24 PRUNED   loss 0.34999   best so far: trial 12
+trial  25 PRUNED   loss 0.33335   best so far: trial 12
+trial  26 COMPLETE loss 0.31116   best so far: trial 12
+trial  27 PRUNED   loss 0.36450   best so far: trial 12
+trial  28 PRUNED   loss 0.36455   best so far: trial 12
+trial  29 PRUNED   loss 0.33581   best so far: trial 12
+trial  30 COMPLETE loss 0.31339   best so far: trial 12
+trial  31 PRUNED   loss 0.32980   best so far: trial 12
+trial  32 PRUNED   loss 0.36629   best so far: trial 12
+trial  33 PRUNED   loss 0.33801   best so far: trial 12
+trial  34 COMPLETE loss 0.31335   best so far: trial 12
+trial  35 COMPLETE loss 0.31360   best so far: trial 12
+trial  36 PRUNED   loss 0.46931   best so far: trial 12
+trial  37 PRUNED   loss 0.33797   best so far: trial 12
+trial  38 PRUNED   loss 0.40673   best so far: trial 12
+trial  39 PRUNED   loss 0.33526   best so far: trial 12
+trial  40 PRUNED   loss 0.39796   best so far: trial 12
+trial  41 PRUNED   loss 0.33322   best so far: trial 12
+trial  42 PRUNED   loss 0.32863   best so far: trial 12
+====================================
+18 complete trials, 25 pruned or failed
+start   trial   0: loss 0.32055 +- 0.01561   {'nTrees': 200, 'depth': 3, 'shrinkage': 0.1, 'subsample': 0.5}
+best    trial  12: loss 0.30906 +- 0.01133   {'nTrees': 400, 'depth': 2, 'shrinkage': 0.1, 'subsample': 0.7}
+chosen  trial  19: loss 0.31945 +- 0.00638   {'nTrees': 450, 'depth': 1, 'shrinkage': 0.26, 'subsample': 0.8}
+parameter importance: depth 0.45, shrinkage 0.35, nTrees 0.18, subsample 0.02
+Written: bdt_eKK/best_params.json (chosen trial), optuna_trials.csv, optuna_results.png
+====================================

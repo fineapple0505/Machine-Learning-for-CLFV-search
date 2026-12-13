@@ -1,0 +1,7 @@
+{
+  "nTrees": 300,
+  "depth": 3,
+  "shrinkage": 0.12,
+  "subsample": 0.9,
+  "nCuts": 8
+}

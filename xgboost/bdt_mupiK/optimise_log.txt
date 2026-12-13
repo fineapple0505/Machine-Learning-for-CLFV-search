@@ -1,0 +1,43 @@
+fold 1: 1480 signal, 1282 background candidates in the training region
+fold 2: 1504 signal, 1323 background candidates in the training region
+fold 3: 1483 signal, 1298 background candidates in the training region
+fold 4: 1450 signal, 1330 background candidates in the training region
+trial   0 COMPLETE loss 0.41638   best so far: trial 0
+trial   1 COMPLETE loss 0.43387   best so far: trial 0
+trial   2 COMPLETE loss 0.44331   best so far: trial 0
+trial   3 COMPLETE loss 0.46919   best so far: trial 0
+trial   4 COMPLETE loss 0.44200   best so far: trial 0
+trial   5 PRUNED   loss 0.46008   best so far: trial 0
+trial   6 COMPLETE loss 0.44489   best so far: trial 0
+trial   7 PRUNED   loss 0.44780   best so far: trial 0
+trial   8 COMPLETE loss 0.43237   best so far: trial 0
+trial   9 PRUNED   loss 0.48726   best so far: trial 0
+trial  10 PRUNED   loss 0.57510   best so far: trial 0
+trial  11 COMPLETE loss 0.42283   best so far: trial 0
+trial  12 PRUNED   loss 0.45264   best so far: trial 0
+trial  13 COMPLETE loss 0.41878   best so far: trial 0
+trial  14 PRUNED   loss 0.47822   best so far: trial 0
+trial  15 COMPLETE loss 0.43440   best so far: trial 0
+trial  16 PRUNED   loss 0.44675   best so far: trial 0
+trial  17 COMPLETE loss 0.42078   best so far: trial 0
+trial  18 COMPLETE loss 0.42179   best so far: trial 0
+trial  19 PRUNED   loss 0.44537   best so far: trial 0
+trial  20 PRUNED   loss 0.45891   best so far: trial 0
+trial  21 PRUNED   loss 0.44090   best so far: trial 0
+trial  22 COMPLETE loss 0.42591   best so far: trial 0
+trial  23 PRUNED   loss 0.45422   best so far: trial 0
+trial  24 COMPLETE loss 0.42350   best so far: trial 0
+trial  25 COMPLETE loss 0.42384   best so far: trial 0
+trial  26 PRUNED   loss 0.45031   best so far: trial 0
+trial  27 COMPLETE loss 0.42289   best so far: trial 0
+trial  28 PRUNED   loss 0.43933   best so far: trial 0
+trial  29 PRUNED   loss 0.42759   best so far: trial 0
+trial  30 COMPLETE loss 0.42129   best so far: trial 0
+====================================
+17 complete trials, 14 pruned or failed
+start   trial   0: loss 0.41638 +- 0.00454   {'n_estimators': 300, 'max_depth': 3, 'min_child_weight': 1, 'learning_rate': 0.1, 'gamma': 0, 'reg_alpha': 0, 'reg_lambda': 1, 'subsample': 0.8}
+best    trial   0: loss 0.41638 +- 0.00454   {'n_estimators': 300, 'max_depth': 3, 'min_child_weight': 1, 'learning_rate': 0.1, 'gamma': 0, 'reg_alpha': 0, 'reg_lambda': 1, 'subsample': 0.8}
+chosen  trial  17: loss 0.42078 +- 0.00566   {'n_estimators': 300, 'max_depth': 2, 'min_child_weight': 0, 'learning_rate': 0.24, 'gamma': 0, 'reg_alpha': 2, 'reg_lambda': 1, 'subsample': 0.9}
+parameter importance: gamma 0.39, learning_rate 0.34, min_child_weight 0.09, max_depth 0.07, reg_alpha 0.04, n_estimators 0.03, subsample 0.02, reg_lambda 0.02
+Written: bdt_mupiK/best_params.json (chosen trial), optuna_trials.csv, optuna_results.png
+====================================

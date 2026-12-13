@@ -1,0 +1,33 @@
+/scratch2/tau_lhh/tau_lhh_bdt/fastbdt/bdt_config.py:236: FutureWarning: In the future `np.bool` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, "bool"):          # older PyFastBDT uses np.bool, which numpy 1.24-1.26 removed
+FastBDT parameters: {'nTrees': 350, 'depth': 3, 'shrinkage': 0.16, 'subsample': 0.9, 'nCuts': 8}
+Classes restricted to the 20 delta box in training: signal, background
+====================================
+Fold 0: trained on 4 folds (22376 cand.), tested on fold 0 (5511 cand.)
+  AUC  train 0.9769   test 0.9545
+  loss train 0.2038   test 0.2697
+  KS p signal 0.000   background 0.004
+====================================
+Fold 1: trained on 4 folds (22222 cand.), tested on fold 1 (5665 cand.)
+  AUC  train 0.9769   test 0.9551
+  loss train 0.2033   test 0.2696
+  KS p signal 0.000   background 0.041
+====================================
+Fold 2: trained on 4 folds (22307 cand.), tested on fold 2 (5580 cand.)
+  AUC  train 0.9771   test 0.9556
+  loss train 0.2029   test 0.2692
+  KS p signal 0.000   background 0.001
+====================================
+Fold 3: trained on 4 folds (22300 cand.), tested on fold 3 (5587 cand.)
+  AUC  train 0.9787   test 0.9463
+  loss train 0.1963   test 0.3024
+  KS p signal 0.000   background 0.085
+====================================
+Fold 4: trained on 4 folds (22343 cand.), tested on fold 4 (5544 cand.)
+  AUC  train 0.9769   test 0.9500
+  loss train 0.2035   test 0.2920
+  KS p signal 0.000   background 0.005
+====================================
+k-fold test AUC: 0.9523 +- 0.0040  (mean +- std over 5 folds)
+Models: bdt_mupipi/bdt_mupipi_fold*.weightfile   Tables: kfold_metrics.csv, learning_curve.csv
+====================================

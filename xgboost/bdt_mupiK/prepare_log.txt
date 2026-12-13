@@ -1,0 +1,41 @@
+Input: /scratch2/tau_lhh/mupiK_hIDprecuts   Output: bdt_mupiK
+Preselection: False   Truth matching: False
+uubar               43840 candidates   weight 1.0
+ddbar               15252 candidates   weight 1.0
+ssbar               18920 candidates   weight 1.0
+ccbar               96039 candidates   weight 1.0
+taupair            247186 candidates   weight 1.0
+mumu                   74 candidates   weight 1.0
+ee                      2 candidates   weight 10.0
+gg                      1 candidates   weight 2.0
+mixed                 684 candidates   weight 1.0
+charged              1563 candidates   weight 1.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/mupiK_hIDprecuts/eeee_mupiK.root
+eemumu                164 candidates   weight 5.0
+eepipi                  8 candidates   weight 1.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/mupiK_hIDprecuts/eeKK_mupiK.root
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/mupiK_hIDprecuts/eepp_mupiK.root
+eetautau              868 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/mupiK_hIDprecuts/K0K0barISR_mupiK.root
+KKISR                   2 candidates   weight 0.5
+pipiISR                29 candidates   weight 0.5
+pipipi0ISR              7 candidates   weight 0.5
+mumumumu              329 candidates   weight 0.5
+mumutautau            227 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/mupiK_hIDprecuts/tautautautau_mupiK.root
+signal               8646 candidates   weight 49.17
+crossfeed epipi        35 candidates   weight 49.17
+crossfeed eKpi          8 candidates   weight 49.17
+crossfeed epiK        471 candidates   weight 49.17
+crossfeed eKK         169 candidates   weight 49.17
+crossfeed mupipi       447 candidates   weight 49.17
+crossfeed muKpi        50 candidates   weight 49.17
+crossfeed muKK       1031 candidates   weight 49.17
+====================================
+Preparation finished.
+Fold file: bdt_mupiK/bdt_fold0.root
+Fold file: bdt_mupiK/bdt_fold1.root
+Fold file: bdt_mupiK/bdt_fold2.root
+Fold file: bdt_mupiK/bdt_fold3.root
+Fold file: bdt_mupiK/bdt_fold4.root
+====================================

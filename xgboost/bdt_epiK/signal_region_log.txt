@@ -1,0 +1,34 @@
+
+Processing signal_region.C("/scratch2/tau_lhh/epiK_skim/tau_epiK_skimntuple.root")...
+
+[1mRooFit v3.60 -- Developed by Wouter Verkerke and David Kirkby[0m 
+                Copyright (C) 2000-2013 NIKHEF, University of California & Stanford University
+                All rights reserved, please read http://roofit.sourceforge.net/license.txt
+
+Info in <TCanvas::Print>: pdf file ./region_epiK_skim.pdf has been created
+fit file: /scratch2/tau_lhh/epiK_skim/tau_epiK_skimntuple.root   13054 signal candidates
+[#0] WARNING:DataHandling -- RooTreeDataStore::loadValues(d) Ignored 60 out-of-range events
+tau_sig_InvM     fit status 0 covQual 3   mu = 1.77663 +- 0.00024   sigma^L = 0.00440 +- 0.00031   sigma^R = 0.00454 +- 0.00022
+Info in <TCanvas::Print>: Current canvas added to pdf file ./region_epiK_skim.pdf
+[#0] WARNING:DataHandling -- RooTreeDataStore::loadValues(d) Ignored 1125 out-of-range events
+Info in <TCanvas::Print>: Current canvas added to pdf file ./region_epiK_skim.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ./region_epiK_skim.pdf
+tau_sig_deltaE   fit status 0 covQual 3   mu = -0.00126 +- 0.00093   sigma^L = 0.01621 +- 0.00137   sigma^R = 0.01259 +- 0.00082
+<M> = 0.2187 DeltaE + 1.77695  ->  rho = -12.34 +- 0.37 deg
+Info in <TCanvas::Print>: png file ./region_epiK_skim_angle.png has been created
+Info in <TCanvas::Print>: Current canvas added to pdf file ./region_epiK_skim.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ./region_epiK_skim.pdf
+Info in <TCanvas::Print>: png file ./region_epiK_skim.png has been created
+Info in <TCanvas::Print>: pdf file ./region_epiK_skim.pdf has been closed
+fitted: /scratch2/tau_lhh/epiK_skim/tau_epiK_skimntuple.root
+plotted: /scratch2/tau_lhh/epiK_skim/tau_epiK_skimntuple.root
+cut: tau_sig_isSignal == 1 || tau_sig_mcErrors == 2048
+mu_M  = 1.77663   sigma_M^L  = 0.00440   sigma_M^R  = 0.00454
+mu_dE = -0.00126   sigma_dE^L = 0.01621   sigma_dE^R = 0.01259
+rho = -12.339 deg
+box:  1.68860 < M < 1.86737,   -0.32538 < deltaE < 0.25062
+n = 11.3307  (90% of the signal events in the box of the fitted file)
+fitted      13054 signal events:  85.43% in box,  76.88% in ellipse (= 89.99% of the box events) |    13054 candidates:  85.43% in box
+         signal candidates outside the box: 2.62% M < lo, 0.17% M > hi, 13.19% dE < lo, 0.38% dE > hi (of all signal candidates)
+-> ./signal_region_epiK.json (region for the BDT scripts)
+-> ./region_epiK_skim.pdf (fits, angle fit, full box, zoom), ./region_epiK_skim.png (zoom), ./region_epiK_skim_angle.png (angle fit), ./region_epiK_skim.txt

@@ -1,0 +1,6 @@
+{
+  "mode": "eKpi", "fitted": "/scratch2/tau_lhh/eKpi_skim/tau_eKpi_skimntuple.root", "cut": "tau_sig_isSignal == 1 || tau_sig_mcErrors == 2048", "mass": "tau_sig_InvM", "sigma_e": "tau_sig_deltaE",
+  "muM": 1.777189, "dML": 0.005246057, "dMR": 0.004096152,
+  "muE": -0.001183311, "dEL": 0.01616322, "dER": 0.01322762,
+  "rho": -0.2038287, "nbox": 20, "n": 11.4945, "frac": 0.9, "n_in_box": true, "n_from": "fitted"
+}

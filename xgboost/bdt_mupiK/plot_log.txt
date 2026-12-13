@@ -1,0 +1,43 @@
+====================================
+                              candidates    events   expected   in the 20 delta box:  candidates    events   expected
+true signal                         7928      6950        nan                                     6858      6137        nan
+fake signal                          718       656        nan                                      546       514        nan
+signal file (true + fake)           8646      7142        nan                                     7404      6271        nan
+crossfeed                           2211      2112        nan                                      452       448        nan
+background                        425195    409170  4.251e+05                                     6560      6368       6660
+====================================
+Fit with method 'trf' failed (Too large work array required -- computation cannot be performed with standard 32-bit LAPACK.)
+tau_sig_InvM         BDT-sample ACB fit: mu = 1.7769   delta^L = 0.003811   delta^R = 0.004122   chi2/ndf = 1.07
+Fit with method 'trf' failed (Too large work array required -- computation cannot be performed with standard 32-bit LAPACK.)
+tau_sig_deltaE       BDT-sample ACB fit: mu = -0.0013922   delta^L = 0.01563   delta^R = 0.01421   chi2/ndf = 1.27
+Permutation importance ...
+====================================
+region                                      sig eff  ev. eff   bkg MC    bkg exp   best cut    eff        B      FOM
+3 δ box                                       0.749    0.770      174        174      0.790  0.475       18  0.08275
+3 δ ellipse                                   0.732    0.755      130        130      0.805  0.445       13  0.08711
+5 δ box                                       0.831    0.846      421        420      0.773  0.543       58  0.05952
+5 δ ellipse                                   0.815    0.831      345      344.5      0.790  0.509       44  0.06262
+20 δ box                                      1.000    1.000     6560       6660      0.814  0.506      298  0.02695
+20 δ ellipse                                  0.989    0.990     4894       4962      0.803  0.528      309  0.02765
+90% ellipse, skimmed (n = 10.22)              0.908    0.917     1408       1415      0.837  0.444       87  0.04098
+90% ellipse, BDT sample (n = 8.76)            0.889    0.900     1025       1028      0.794  0.529      105  0.04502
+====================================
+n_signal_test            6858
+n_fake_test              546
+n_cross_test             452
+auc_train                0.9291961877629872
+auc_test                 0.8948828871176755
+auc_region_test          0.8948828871176755
+auc_fake_test            0.8592840325327752
+ks_p_signal              5.909055006437579e-05
+ks_p_fake                0.12656977050693932
+ks_p_background          0.0001280714086374117
+best_cut                 0.794
+signal_eff_bdt_only      0.5449110527850686
+fake_eff_bdt_only        0.4523809523809524
+cross_eff_bdt_only       0.38716814159292035
+background_eff_bdt_only  0.05353254748855019
+box_enrichment           1.907999574331072
+Working point: 90% ellipse, BDT sample (n = 8.76), BDT > 0.7940 (best Punzi cut of the region): eff 0.529 (3420 signal events), B 105 (105 MC), FOM 0.04502
+Report (XGBoost): bdt_mupiK/plots/bdt_report_mupiK.pdf
+====================================

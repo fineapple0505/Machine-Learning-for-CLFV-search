@@ -1,0 +1,21 @@
+sample,n_mc,expected_total,bdt_eff,expected_box_after_cut,n_mc_box_after_cut
+taupair,2982,2982.0,0.09188464118041582,95.0,95
+uubar,2939,2939.0,0.027900646478394013,35.0,35
+ssbar,1735,1735.0,0.051296829971181554,32.0,32
+ddbar,408,408.0,0.01715686274509804,2.0,2
+eemumu,67,335.0,0.0,0.0,0
+mumumumu,279,139.5,0.0,0.0,0
+ccbar,44,44.0,0.045454545454545456,0.0,0
+mumu,7,7.0,0.0,0.0,0
+eetautau,12,6.0,0.16666666666666666,1.0,2
+eeee,1,5.0,0.0,0.0,0
+mumutautau,6,3.0,0.0,0.0,0
+charged,2,2.0,0.0,0.0,0
+pipiISR,1,0.5,0.0,0.0,0
+signal; true,6946,nan,0.545637777137921,nan,3645
+signal; fake,85,nan,0.35294117647058826,nan,24
+crossfeed epipi,2,nan,0.0,nan,0
+crossfeed eKpi,8,nan,0.125,nan,1
+crossfeed mupipi,35,nan,0.2571428571428571,nan,2
+crossfeed mupiK,19,nan,0.3157894736842105,nan,2
+crossfeed muKK,17,nan,0.11764705882352941,nan,0

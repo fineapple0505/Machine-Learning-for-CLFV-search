@@ -1,0 +1,41 @@
+Input: /scratch2/tau_lhh/epiK_hIDprecuts   Output: bdt_epiK
+Preselection: False   Truth matching: False
+uubar               20359 candidates   weight 1.0
+ddbar                6909 candidates   weight 1.0
+ssbar                7954 candidates   weight 1.0
+ccbar               57788 candidates   weight 1.0
+taupair             56449 candidates   weight 1.0
+mumu                   17 candidates   weight 1.0
+ee                    695 candidates   weight 10.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epiK_hIDprecuts/gg_epiK.root
+mixed                 528 candidates   weight 1.0
+charged              1302 candidates   weight 1.0
+eeee                  979 candidates   weight 5.0
+eemumu                139 candidates   weight 5.0
+eepipi                  2 candidates   weight 1.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epiK_hIDprecuts/eeKK_epiK.root
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epiK_hIDprecuts/eepp_epiK.root
+eetautau              642 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epiK_hIDprecuts/K0K0barISR_epiK.root
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/epiK_hIDprecuts/KKISR_epiK.root
+pipiISR                12 candidates   weight 0.5
+pipipi0ISR              7 candidates   weight 0.5
+mumumumu                8 candidates   weight 0.5
+mumutautau             27 candidates   weight 0.5
+tautautautau            1 candidates   weight 0.1
+signal               8516 candidates   weight 19.28
+crossfeed epipi       437 candidates   weight 19.28
+crossfeed eKpi         67 candidates   weight 19.28
+crossfeed eKK         897 candidates   weight 19.28
+crossfeed mupipi         8 candidates   weight 19.28
+crossfeed muKpi         6 candidates   weight 19.28
+crossfeed mupiK        94 candidates   weight 19.28
+crossfeed muKK         46 candidates   weight 19.28
+====================================
+Preparation finished.
+Fold file: bdt_epiK/bdt_fold0.root
+Fold file: bdt_epiK/bdt_fold1.root
+Fold file: bdt_epiK/bdt_fold2.root
+Fold file: bdt_epiK/bdt_fold3.root
+Fold file: bdt_epiK/bdt_fold4.root
+====================================

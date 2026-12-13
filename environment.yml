@@ -1,0 +1,17 @@
+# Complete environment for the tau -> l h h BDT scripts without basf2 (everything from conda-forge):
+#   conda env create -f environment.yml        (or: mamba / micromamba create -f environment.yml)
+#   conda activate tau_lhh_bdt
+name: tau_lhh_bdt
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - root>=6.24          # ROOT with PyROOT, RooFit and hadd (signal_region.C, reading/writing the fold files)
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib>=3.4
+  - xgboost>=1.6        # XGBoost version
+  - fastbdt             # FastBDT version (C++ library + Python interface PyFastBDT)
+  - optuna              # optimise_bdt.py (brings SQLAlchemy)
+  - plothist            # optional: plot style of plot_bdt.py

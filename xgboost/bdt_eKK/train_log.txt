@@ -1,0 +1,31 @@
+XGBoost parameters: {'n_estimators': 350, 'max_depth': 2, 'learning_rate': 0.14, 'min_child_weight': 8, 'gamma': 2, 'reg_alpha': 3, 'reg_lambda': 16, 'subsample': 0.5}
+Classes restricted to the 20 delta box in training: signal, background
+====================================
+Fold 0: trained on 4 folds (5685 cand.), tested on fold 0 (1467 cand.)
+  AUC  train 0.9784   test 0.9609
+  loss train 0.2045   test 0.2553
+  KS p signal 0.384   background 0.241
+====================================
+Fold 1: trained on 4 folds (5743 cand.), tested on fold 1 (1409 cand.)
+  AUC  train 0.9805   test 0.9434
+  loss train 0.1957   test 0.3107
+  KS p signal 0.834   background 0.013
+====================================
+Fold 2: trained on 4 folds (5745 cand.), tested on fold 2 (1407 cand.)
+  AUC  train 0.9800   test 0.9436
+  loss train 0.1951   test 0.3070
+  KS p signal 0.093   background 0.006
+====================================
+Fold 3: trained on 4 folds (5661 cand.), tested on fold 3 (1491 cand.)
+  AUC  train 0.9797   test 0.9507
+  loss train 0.1993   test 0.2909
+  KS p signal 0.696   background 0.002
+====================================
+Fold 4: trained on 4 folds (5774 cand.), tested on fold 4 (1378 cand.)
+  AUC  train 0.9801   test 0.9488
+  loss train 0.1965   test 0.2940
+  KS p signal 0.823   background 0.017
+====================================
+k-fold test AUC: 0.9495 +- 0.0071  (mean +- std over 5 folds)
+Models: bdt_eKK/bdt_eKK_fold*.json   Tables: kfold_metrics.csv, learning_curve.csv
+====================================

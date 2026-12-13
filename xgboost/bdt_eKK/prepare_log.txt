@@ -1,0 +1,41 @@
+Input: /scratch2/tau_lhh/eKK_hIDprecuts   Output: bdt_eKK
+Preselection: False   Truth matching: False
+uubar               13867 candidates   weight 1.0
+ddbar                1668 candidates   weight 1.0
+ssbar                5723 candidates   weight 1.0
+ccbar               10885 candidates   weight 1.0
+taupair             13827 candidates   weight 1.0
+mumu                    2 candidates   weight 1.0
+ee                     74 candidates   weight 10.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/eKK_hIDprecuts/gg_eKK.root
+mixed                  70 candidates   weight 1.0
+charged               175 candidates   weight 1.0
+eeee                   57 candidates   weight 5.0
+eemumu                  7 candidates   weight 5.0
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/eKK_hIDprecuts/eepipi_eKK.root
+eeKK                    2 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/eKK_hIDprecuts/eepp_eKK.root
+eetautau              121 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/eKK_hIDprecuts/K0K0barISR_eKK.root
+KKISR                   1 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/eKK_hIDprecuts/pipiISR_eKK.root
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/eKK_hIDprecuts/pipipi0ISR_eKK.root
+mumumumu                1 candidates   weight 0.5
+mumutautau              3 candidates   weight 0.5
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/eKK_hIDprecuts/tautautautau_eKK.root
+signal               7117 candidates   weight 6.652
+crossfeed epipi         1 candidates   weight 6.652
+crossfeed eKpi        338 candidates   weight 6.652
+crossfeed epiK        341 candidates   weight 6.652
+NO 'taupair' TREE OR EMPTY, skipped: /scratch2/tau_lhh/eKK_hIDprecuts/gen_mupipi_eKK.root
+crossfeed muKpi         4 candidates   weight 6.652
+crossfeed mupiK         9 candidates   weight 6.652
+crossfeed muKK         48 candidates   weight 6.652
+====================================
+Preparation finished.
+Fold file: bdt_eKK/bdt_fold0.root
+Fold file: bdt_eKK/bdt_fold1.root
+Fold file: bdt_eKK/bdt_fold2.root
+Fold file: bdt_eKK/bdt_fold3.root
+Fold file: bdt_eKK/bdt_fold4.root
+====================================

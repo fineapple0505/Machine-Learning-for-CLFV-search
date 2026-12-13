@@ -1,0 +1,131 @@
+/scratch2/tau_lhh/tau_lhh_bdt/fastbdt/bdt_config.py:236: FutureWarning: In the future `np.bool` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, "bool"):          # older PyFastBDT uses np.bool, which numpy 1.24-1.26 removed
+fold 1: 1166 signal, 556 background candidates in the training region
+fold 2: 1181 signal, 607 background candidates in the training region
+fold 3: 1152 signal, 515 background candidates in the training region
+fold 4: 1165 signal, 548 background candidates in the training region
+trial   0 COMPLETE loss 0.40929   best so far: trial 0
+trial   1 COMPLETE loss 0.41815   best so far: trial 0
+trial   2 COMPLETE loss 0.50696   best so far: trial 0
+trial   3 COMPLETE loss 0.50603   best so far: trial 0
+trial   4 COMPLETE loss 0.44161   best so far: trial 0
+trial   5 PRUNED   loss 0.47888   best so far: trial 0
+trial   6 PRUNED   loss 1.90075   best so far: trial 0
+trial   7 PRUNED   loss 0.88258   best so far: trial 0
+trial   8 COMPLETE loss 0.42650   best so far: trial 0
+trial   9 PRUNED   loss 1.28956   best so far: trial 0
+trial  10 PRUNED   loss 0.45082   best so far: trial 0
+trial  11 PRUNED   loss 0.49059   best so far: trial 0
+trial  12 PRUNED   loss 0.75563   best so far: trial 0
+trial  13 PRUNED   loss 0.56039   best so far: trial 0
+trial  14 PRUNED   loss 0.51047   best so far: trial 0
+trial  15 COMPLETE loss 0.41633   best so far: trial 0
+trial  16 PRUNED   loss 0.44251   best so far: trial 0
+trial  17 PRUNED   loss 0.47015   best so far: trial 0
+trial  18 PRUNED   loss 0.44898   best so far: trial 0
+trial  19 COMPLETE loss 0.40886   best so far: trial 19
+trial  20 PRUNED   loss 0.43755   best so far: trial 19
+trial  21 COMPLETE loss 0.40804   best so far: trial 21
+trial  22 PRUNED   loss 0.49512   best so far: trial 21
+trial  23 PRUNED   loss 0.50840   best so far: trial 21
+trial  24 COMPLETE loss 0.40701   best so far: trial 24
+trial  25 COMPLETE loss 0.40841   best so far: trial 24
+trial  26 COMPLETE loss 0.40598   best so far: trial 26
+trial  27 PRUNED   loss 0.42749   best so far: trial 26
+trial  28 PRUNED   loss 0.46357   best so far: trial 26
+trial  29 PRUNED   loss 0.41406   best so far: trial 26
+trial  30 PRUNED   loss 0.61622   best so far: trial 26
+trial  31 PRUNED   loss 0.43158   best so far: trial 26
+trial  32 PRUNED   loss 0.45889   best so far: trial 26
+trial  33 COMPLETE loss 0.41080   best so far: trial 26
+trial  34 PRUNED   loss 0.44166   best so far: trial 26
+trial  35 PRUNED   loss 0.50727   best so far: trial 26
+trial  36 PRUNED   loss 0.50695   best so far: trial 26
+trial  37 PRUNED   loss 0.42600   best so far: trial 26
+trial  38 PRUNED   loss 0.49979   best so far: trial 26
+trial  39 PRUNED   loss 0.43737   best so far: trial 26
+trial  40 PRUNED   loss 0.43164   best so far: trial 26
+trial  41 PRUNED   loss 0.49796   best so far: trial 26
+trial  42 PRUNED   loss 0.47674   best so far: trial 26
+trial  43 PRUNED   loss 0.42521   best so far: trial 26
+trial  44 PRUNED   loss 0.43007   best so far: trial 26
+trial  45 PRUNED   loss 0.42642   best so far: trial 26
+trial  46 COMPLETE loss 0.40808   best so far: trial 26
+trial  47 PRUNED   loss 0.54026   best so far: trial 26
+trial  48 PRUNED   loss 0.42963   best so far: trial 26
+trial  49 COMPLETE loss 0.40647   best so far: trial 26
+trial  50 PRUNED   loss 0.44213   best so far: trial 26
+trial  51 PRUNED   loss 0.44001   best so far: trial 26
+trial  52 PRUNED   loss 0.42488   best so far: trial 26
+trial  53 COMPLETE loss 0.40300   best so far: trial 53
+trial  54 PRUNED   loss 0.43526   best so far: trial 53
+trial  55 PRUNED   loss 0.42251   best so far: trial 53
+trial  56 PRUNED   loss 0.42271   best so far: trial 53
+trial  57 COMPLETE loss 0.40716   best so far: trial 53
+trial  58 PRUNED   loss 0.43005   best so far: trial 53
+trial  59 PRUNED   loss 0.43075   best so far: trial 53
+trial  60 PRUNED   loss 0.44652   best so far: trial 53
+trial  61 PRUNED   loss 0.43579   best so far: trial 53
+trial  62 PRUNED   loss 0.42860   best so far: trial 53
+trial  63 PRUNED   loss 0.44915   best so far: trial 53
+trial  64 PRUNED   loss 0.42602   best so far: trial 53
+trial  65 PRUNED   loss 0.42939   best so far: trial 53
+trial  66 PRUNED   loss 0.42539   best so far: trial 53
+trial  67 COMPLETE loss 0.40578   best so far: trial 53
+trial  68 PRUNED   loss 0.42485   best so far: trial 53
+trial  69 PRUNED   loss 0.43385   best so far: trial 53
+trial  70 PRUNED   loss 0.44784   best so far: trial 53
+trial  71 PRUNED   loss 0.42698   best so far: trial 53
+trial  72 COMPLETE loss 0.40495   best so far: trial 53
+trial  73 PRUNED   loss 0.42419   best so far: trial 53
+trial  74 PRUNED   loss 0.42182   best so far: trial 53
+trial  75 PRUNED   loss 0.44127   best so far: trial 53
+trial  76 COMPLETE loss 0.40258   best so far: trial 76
+trial  77 COMPLETE loss 0.40468   best so far: trial 76
+trial  78 PRUNED   loss 0.43030   best so far: trial 76
+trial  79 COMPLETE loss 0.40230   best so far: trial 79
+trial  80 PRUNED   loss 0.44607   best so far: trial 79
+trial  81 PRUNED   loss 0.42472   best so far: trial 79
+trial  82 PRUNED   loss 0.42953   best so far: trial 79
+trial  83 COMPLETE loss 0.40639   best so far: trial 79
+trial  84 PRUNED   loss 0.45589   best so far: trial 79
+trial  85 PRUNED   loss 0.42957   best so far: trial 79
+trial  86 COMPLETE loss 0.40073   best so far: trial 86
+trial  87 PRUNED   loss 0.42037   best so far: trial 86
+trial  88 PRUNED   loss 0.42667   best so far: trial 86
+trial  89 PRUNED   loss 0.42232   best so far: trial 86
+trial  90 PRUNED   loss 0.42967   best so far: trial 86
+trial  91 PRUNED   loss 0.43958   best so far: trial 86
+trial  92 PRUNED   loss 0.42961   best so far: trial 86
+trial  93 PRUNED   loss 0.42651   best so far: trial 86
+trial  94 COMPLETE loss 0.40153   best so far: trial 86
+trial  95 COMPLETE loss 0.40463   best so far: trial 86
+trial  96 PRUNED   loss 0.42975   best so far: trial 86
+trial  97 PRUNED   loss 0.42817   best so far: trial 86
+trial  98 PRUNED   loss 0.42175   best so far: trial 86
+trial  99 PRUNED   loss 0.44468   best so far: trial 86
+trial 100 PRUNED   loss 0.42973   best so far: trial 86
+trial 101 PRUNED   loss 0.42970   best so far: trial 86
+trial 102 PRUNED   loss 0.42307   best so far: trial 86
+trial 103 PRUNED   loss 0.42357   best so far: trial 86
+trial 104 PRUNED   loss 0.51591   best so far: trial 86
+trial 105 PRUNED   loss 0.45336   best so far: trial 86
+trial 106 PRUNED   loss 0.43011   best so far: trial 86
+trial 107 PRUNED   loss 0.42523   best so far: trial 86
+trial 108 PRUNED   loss 0.43192   best so far: trial 86
+trial 109 PRUNED   loss 0.44280   best so far: trial 86
+trial 110 COMPLETE loss 0.40625   best so far: trial 86
+trial 111 PRUNED   loss 0.42631   best so far: trial 86
+trial 112 PRUNED   loss 0.42300   best so far: trial 86
+trial 113 PRUNED   loss 0.46220   best so far: trial 86
+trial 114 PRUNED   loss 0.43999   best so far: trial 86
+trial 115 COMPLETE loss 0.40094   best so far: trial 86
+trial 116 PRUNED   loss 0.44856   best so far: trial 86
+====================================
+28 complete trials, 89 pruned or failed
+start   trial   0: loss 0.40929 +- 0.00708   {'nTrees': 200, 'depth': 3, 'shrinkage': 0.1, 'subsample': 0.5}
+best    trial  86: loss 0.40073 +- 0.00813   {'nTrees': 250, 'depth': 4, 'shrinkage': 0.06, 'subsample': 0.8}
+chosen  trial 110: loss 0.40625 +- 0.00618   {'nTrees': 300, 'depth': 3, 'shrinkage': 0.06, 'subsample': 0.8}
+parameter importance: nTrees 0.47, shrinkage 0.28, depth 0.17, subsample 0.08
+Written: bdt_muKK/best_params.json (chosen trial), optuna_trials.csv, optuna_results.png
+====================================

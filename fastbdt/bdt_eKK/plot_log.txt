@@ -1,0 +1,45 @@
+/scratch2/tau_lhh/tau_lhh_bdt/fastbdt/bdt_config.py:236: FutureWarning: In the future `np.bool` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, "bool"):          # older PyFastBDT uses np.bool, which numpy 1.24-1.26 removed
+====================================
+                              candidates    events   expected   in the 20 delta box:  candidates    events   expected
+true signal                         7018      7018        nan                                     5990      5990        nan
+fake signal                           99        99        nan                                       41        41        nan
+signal file (true + fake)           7117      7116        nan                                     6031      6030        nan
+crossfeed                            741       741        nan                                       38        38        nan
+background                         46483     46457  4.734e+04                                     1121      1121       1150
+====================================
+Fit with method 'trf' failed (Too large work array required -- computation cannot be performed with standard 32-bit LAPACK.)
+tau_sig_InvM         BDT-sample ACB fit: mu = 1.7771   delta^L = 0.003933   delta^R = 0.003164   chi2/ndf = 0.94
+Fit with method 'trf' failed (Too large work array required -- computation cannot be performed with standard 32-bit LAPACK.)
+tau_sig_deltaE       BDT-sample ACB fit: mu = -0.011343   delta^L = 0.007326   delta^R = 0.02043   chi2/ndf = 1.00
+Permutation importance ...
+====================================
+region                                      sig eff  ev. eff   bkg MC    bkg exp   best cut    eff        B      FOM
+3 δ box                                       0.682    0.682       30         30      0.636  0.598        2   0.2052
+3 δ ellipse                                   0.664    0.664       27         27      0.605  0.590        2   0.2025
+5 δ box                                       0.790    0.790       78         78      0.717  0.661        7   0.1594
+5 δ ellipse                                   0.775    0.775       62         62      0.717  0.648        4   0.1851
+20 δ box                                      1.000    1.000     1121       1150      0.954  0.445        9  0.09898
+20 δ ellipse                                  0.977    0.977      819        849      0.932  0.525       11   0.1091
+90% ellipse, skimmed (n = 11.19)              0.904    0.904      274        283      0.951  0.441        3   0.1364
+90% ellipse, BDT sample (n = 10.84)           0.900    0.900      253        262      0.951  0.439        3   0.1357
+====================================
+n_signal_test            5990
+n_fake_test              41
+n_cross_test             38
+auc_train                0.9693065158181479
+auc_test                 0.9453075131012821
+auc_region_test          0.9453075131012821
+auc_fake_test            0.9264794733996884
+ks_p_signal              0.0021003993761646153
+ks_p_fake                0.9624714983747609
+ks_p_background          0.004452047698304481
+best_cut                 0.9510000000000001
+signal_eff_bdt_only      0.46060100166944906
+fake_eff_bdt_only        0.3902439024390244
+cross_eff_bdt_only       0.052631578947368425
+background_eff_bdt_only  0.010430247718383311
+box_enrichment           1.0978053435114503
+Working point: 90% ellipse, BDT sample (n = 10.84), BDT > 0.9510 (best Punzi cut of the region): eff 0.439 (2627 signal events), B 3 (3 MC), FOM 0.1357
+Report (FastBDT): bdt_eKK/plots/bdt_report_eKK.pdf
+====================================

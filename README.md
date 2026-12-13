@@ -271,7 +271,7 @@ How it works and how it avoids over-optimisation:
 
 - **Inner cross-validation:** each trial trains on three of folds 1–4 and scores the weighted cross-entropy on the fourth, four times. Fold 0 is never used, so the fold-0 numbers stay an unbiased check.
 - **Pruning:** a trial worse than the median of earlier trials after an inner split is stopped (pruned).
-- **Stopping:** at most `max_trials` (100) trials per run. The run stops when the best trial hasn't changed for `patience` (25) trials.
+- **Stopping:** at most `max_trials` (150) trials per run. The run stops when the best trial hasn't changed for `patience` (30) trials.
 - **Choice:** the **simplest** trial whose loss is within one standard error of the best. Simplest means shallower trees, then fewer trees, then more regularisation (XGBoost) or smaller shrinkage (FastBDT). This is written to `best_params.json`.
 - **Output:** `optuna_trials.csv` lists every trial. `optuna_results.png` shows the loss per trial and against each parameter.
 - **Resuming:** the study is stored in `optuna_<mode>.db` under a name made from the method and the grid. Running again with the same grid continues it; changing the grid starts a new study, so old trials are never mixed in.
